@@ -1,0 +1,2215 @@
+<!DOCTYPE html>
+
+<html lang="en" class="scroll-smooth">
+
+
+
+<head>
+
+    
+
+    <meta name="description" content="India Express Curry House – Authentic British Indian takeaway in Tulum. Order via WhatsApp or Tomato.mx. Fresh, flavorful curries, samosas, and biryanis made daily." />
+
+    <meta property="og:title" content="India Express Curry House - Tulum" />
+
+    <meta property="og:description" content="Authentic British Indian Food in Tulum. Order via WhatsApp or Tomato.mx." />
+
+    <meta property="og:image" content="https://indiaexpress.food/images/cover.png" />
+
+    <meta property="og:type" content="restaurant" />
+
+    <meta name="keywords" content="India Express Tulum, Indian restaurant Tulum, Curry House Tulum, Indian takeaway Tulum" />
+
+    <link rel="icon" href="images/favicon.ico" />
+
+
+
+
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>India Express - Tulum</title>
+
+    
+
+    <!-- Load Tailwind CSS -->
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    
+
+    <!-- Load Google Fonts -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    
+
+    <!-- ✅ Add this JSON-LD script here -->
+
+      <script type="application/ld+json">
+
+      {
+
+        "@context": "https://schema.org",
+
+        "@type": "Restaurant",
+
+        "name": "India Express Curry House",
+
+        "address": {
+
+          "@type": "PostalAddress",
+
+          "streetAddress": "Calle Sol Oriente Mza 19 lote 9, local 1, Tulum Centro",
+
+          "addressLocality": "Tulum",
+
+          "addressRegion": "Q.R.",
+
+          "postalCode": "77760",
+
+          "addressCountry": "MX"
+
+        },
+
+        "telephone": "+52 984 231 7928",
+
+        "servesCuisine": "Indian",
+
+        "priceRange": "$$",
+
+        "url": "https://indiaexpress.food",
+
+        "image": "https://indiaexpress.food/images/cover.png"
+
+      }
+
+      </script>
+
+    
+
+    <style>
+
+/* Base */
+
+body {
+
+  font-family: 'Inter', sans-serif;
+
+  background-color: #121212;
+
+  color: #E0E0E0;
+
+}
+
+.bg-gray-950-custom { background-color: #1a1a1a; }
+
+.bg-gray-900-custom { background-color: #2a2a2a; }
+
+.map-container iframe { filter: invert(90%) hue-rotate(180deg); }
+
+
+
+/* Hero */
+
+#home {
+
+  background-position: center center;
+
+  background-size: cover;
+
+}
+
+@media (max-width: 640px) {
+
+  #home {
+
+    background-image: url('images/cover-mobile.png') !important;
+
+    background-position: top center;
+
+    background-size: cover;
+
+    padding: 2rem 1rem;
+
+  }
+
+}
+
+
+
+/* Gallery */
+
+.gallery-wrap {
+
+  overflow: hidden;
+
+  position: relative;
+
+  height: 400px;
+
+  border-radius: 0.5rem;
+
+  box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1), 0 4px 6px -2px rgba(0,0,0,0.05);
+
+  width: 425px;
+
+  margin: 0 auto;
+
+}
+
+.gallery-track {
+
+  display: flex;
+
+  width: calc((250px + 16px) * 12);
+
+  animation: scroll 40s linear infinite;
+
+}
+
+.gallery-track:hover { animation-play-state: paused; }
+
+.gallery-slide {
+
+  width: 250px;
+
+  height: 400px;
+
+  margin: 0 8px;
+
+}
+
+.gallery-slide img {
+
+  width: 100%;
+
+  height: 100%;
+
+  object-fit: cover;
+
+  border-radius: 0.5rem;
+
+}
+
+@keyframes scroll {
+
+  0% { transform: translateX(0); }
+
+  100% { transform: translateX(-1596px); }
+
+}
+
+@media (max-width: 640px) {
+
+  .gallery-wrap {
+
+    width: 90vw;
+
+    height: 300px;
+
+  }
+
+  .gallery-slide {
+
+    width: 80vw;
+
+    height: 300px;
+
+  }
+
+}
+
+
+
+/* Tabs */
+
+.tab-panel { display: none; }
+
+.tab-panel.active { display: block; }
+
+.tab-button.active {
+
+  color: #f59e0b;
+
+  border-color: #f59e0b;
+
+}
+
+
+
+/* Mobile-friendly spacing & fonts */
+
+@media (max-width: 640px) {
+
+  body { padding: 0 1rem; }
+
+  section { padding-left: 0; padding-right: 0; }
+
+  h1, h2, h3 { line-height: 1.25; }
+
+  p { font-size: 1rem; line-height: 1.6; }
+
+  .tab-button { font-size: 0.9rem; padding: 0.5rem 0.75rem; }
+
+  .p-4 { padding: 1rem !important; }
+
+  a.px-6.py-3 { width: 100%; }
+
+}
+
+
+
+/* Contact icons */
+
+@media (max-width: 640px) {
+
+  #contact .flex.items-start.space-x-4 { align-items: center; }
+
+  #contact svg { width: 1.5rem; height: 1.5rem; }
+
+}
+
+
+
+/* Minor responsive text adjustments */
+
+@media (max-width: 768px) {
+
+  .text-lg { font-size: 1rem; }
+
+  .sm\:text-4xl { font-size: 1.75rem; }
+
+}
+
+</style>
+
+</head>
+
+
+
+<body class="antialiased">
+
+
+    <!-- Closed Popup - Disabled 
+     
+<div id="closedPopup" class="fixed inset-0 bg-black/70 flex items-center justify-center z-[9999]">
+    <div class="bg-white text-black p-6 rounded-xl shadow-2xl w-80 text-center">
+        <h2 class="text-2xl font-bold mb-2">Greetings!</h2>
+        <p>Sorry, we are closed for the day. We are back tomorrow 17th November!</p>
+        <button onclick="document.getElementById('closedPopup').style.display='none'"
+            class="mt-4 bg-red-600 text-white px-4 py-2 rounded-lg">OK</button>
+    </div>
+</div>
+    -->
+
+    <!-- 
+
+      Header & Navigation
+
+    -->
+
+    <header class="sticky top-0 z-50 bg-gray-950-custom/80 backdrop-blur-lg shadow-md">
+
+        <nav class="container mx-auto max-w-6xl px-4 py-4">
+
+            <div class="flex items-center justify-between">
+
+                
+
+                <!-- Logo / Site Title -->
+
+                <a href="#home" class="text-2xl font-bold text-white transition-colors hover:text-amber-500">
+
+                    India Express
+
+                </a>
+
+                
+
+         <!-- Desktop Nav Links -->
+
+<div class="hidden space-x-6 md:flex">
+
+  <a href="#menu" class="text-gray-300 transition-colors hover:text-amber-500">
+
+    Menu
+
+  </a>
+
+
+
+</div>
+
+
+
+
+
+<!-- Social Media Icons -->
+
+<div class="hidden md:flex items-center space-x-4">
+
+  <!-- Instagram -->
+
+  <a href="https://www.instagram.com/indiaexpresstulum" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-pink-500 transition">
+
+    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+
+      <path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2zm0 1.5A4.25 4.25 0 0 0 3.5 7.75v8.5A4.25 4.25 0 0 0 7.75 20.5h8.5a4.25 4.25 0 0 0 4.25-4.25v-8.5A4.25 4.25 0 0 0 16.25 3.5h-8.5zm4.25 3.25a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 1.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7zm5.5-.75a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/>
+
+    </svg>
+
+  </a>
+
+
+
+  <!-- Facebook -->
+
+  <a href="https://www.facebook.com/indiaexpresstulum" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-blue-500 transition">
+
+    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+
+      <path d="M22 12a10 10 0 1 0-11.5 9.9v-7h-2v-3h2v-2.3c0-2 1.2-3.2 3-3.2.9 0 1.8.16 1.8.16v2h-1c-1 0-1.3.63-1.3 1.3V12h2.2l-.35 3h-1.85v7A10 10 0 0 0 22 12"/>
+
+    </svg>
+
+  </a>
+
+
+
+</div>
+
+                
+
+               <!-- Mobile Menu Buttons -->
+
+<div class="md:hidden flex space-x-3">
+
+  <a href="#menu"
+
+     class="px-4 py-2 text-sm font-medium text-white bg-amber-600 rounded-lg shadow-md transition-transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-amber-500 focus:ring-offset-2 focus:ring-offset-gray-900">
+
+     Menu
+
+  </a>
+
+
+
+</div>
+
+
+
+                <div class="flex md:hidden justify-center mt-3 space-x-4">
+
+  <!-- repeat the same 3 <a> icons here -->
+
+</div>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+
+    <main>
+
+
+
+        <!-- 
+
+          Section 1: Hero
+
+        -->
+
+        <section id="home" class="h-[calc(100vh-68px)] relative flex items-center justify-center text-center text-white p-4" style="background-image: url('images/cover.png'); background-size: cover; background-position: center;">
+
+            
+
+            <!-- Dark Overlay - disabled as the image is now dark apart from logo-->
+
+            <!-- <div class="absolute inset-0 bg-black/60"></div> -->
+
+
+
+            <!-- Hero Content -->
+
+            <div class="relative z-10 flex flex-col items-center">
+
+                <h1 class="text-4xl font-bold text-[#F8E2B1] drop-shadow-md sm:text-5xl md:text-6xl">
+
+                    Authentic British Indian Food
+
+                </h1>
+
+                <p class="mt-4 max-w-xl text-lg text-gray-200 drop-shadow-md">
+
+                    Tulum's finest takeaway. All your favorite dishes, packed with flavor and cooked to order.
+
+                </p>
+
+                
+
+<!-- Call-to-Action Buttons -->
+
+<div class="mt-8 flex flex-col items-center space-y-4">
+
+
+
+  <!-- Top row: Order Now + Delivery -->
+
+  <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
+
+    
+
+    <!-- Order Now for Pickup -->
+
+    <a href="order.html"
+
+       class="flex items-center justify-center px-6 py-3 text-lg font-semibold text-white bg-amber-500 rounded-lg shadow-lg transition-transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-amber-400 focus:ring-offset-2 focus:ring-offset-gray-900">
+
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+
+           stroke="currentColor" stroke-width="2" class="w-6 h-6 mr-3 text-white">
+
+        <path stroke-linecap="round" stroke-linejoin="round"
+
+              d="M3 3h18v4H3V3zm0 6h18v12H3V9z" />
+
+      </svg>
+
+      Order Now for Pickup
+
+    </a>
+
+
+
+    <!-- Delivery on Tomato.mx -->
+
+    <a href="https://tomato.mx/india-express-curry-house"
+
+       target="_blank"
+
+       rel="noopener noreferrer"
+
+       class="flex items-center justify-center px-6 py-3 text-lg font-semibold text-white bg-red-600 rounded-lg shadow-lg transition-transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-red-400 focus:ring-offset-2 focus:ring-offset-gray-900">
+
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+
+           fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+
+           class="w-7 h-7 mr-3">
+
+        <circle cx="5.5" cy="17.5" r="2.5"/>
+
+        <circle cx="18.5" cy="17.5" r="2.5"/>
+
+        <path d="M12 17.5h1a2 2 0 0 0 2-2v-2h4l1 3"/>
+
+        <path d="M6.5 15.5l1.5-4h6l2 4"/>
+
+        <path d="M8 11.5H3l2 4"/>
+
+      </svg>
+
+      Delivery on Tomato.mx
+
+    </a>
+
+  </div>
+
+
+
+  <!-- WhatsApp button centered below -->
+
+  <a href="https://wa.me/9842317928"
+
+     target="_blank"
+
+     rel="noopener noreferrer"
+
+     class="flex items-center justify-center px-6 py-3 text-lg font-semibold text-white bg-green-500 rounded-lg shadow-lg transition-transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-green-400 focus:ring-offset-2 focus:ring-offset-gray-900">
+
+    <svg class="w-6 h-6 mr-3" fill="currentColor" viewBox="0 0 24 24">
+
+      <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.0-6.556 5.333-11.891 11.893-11.891 3.181.0 6.167 1.24 8.413 3.488 2.245 2.248 3.487 5.235 3.487 8.413.0 6.557-5.335 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.451-4.437-9.887-9.889-9.888-5.451 0-9.887 4.434-9.889 9.888.001 2.228.651 4.385 1.838 6.215l-.341 1.236 1.252-.328z" />
+
+    </svg>
+
+    Order via WhatsApp
+
+  </a>
+
+
+
+</div>
+
+            </div>
+
+        </section>
+
+
+
+
+
+        <!-- 
+
+          Section 2: About Us
+
+        -->
+
+        <section id="about" class="py-20 md:py-32 bg-gray-950-custom">
+
+            <div class="container mx-auto max-w-6xl px-4">
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+
+                    
+
+                    <!-- New Scrolling Gallery -->
+
+                    <div class="gallery-wrap">
+
+                        <div class="gallery-track">
+
+                            <!-- Gallery Images -->
+
+                            <div class="gallery-slide"><img src="https://indiaexpress.food/images/cookflame.jpg" alt="Chef cooking with flame"></div>
+
+                            <div class="gallery-slide"><img src="https://indiaexpress.food/images/biryani.jpg" alt="Biryani dish"></div>
+
+                            <div class="gallery-slide"><img src="https://indiaexpress.food/images/palakpaneer.jpg" alt="Palak Paneer dish"></div>
+
+                            <div class="gallery-slide"><img src="https://indiaexpress.food/images/samosas.jpg" alt="Samosas Starter"></div>
+
+                            <div class="gallery-slide"><img src="https://indiaexpress.food/images/spread.jpg" alt="Dinner"></div>
+
+                            <div class="gallery-slide"><img src="https://indiaexpress.food/images/chickpea.jpg" alt="Chickpea Salad"></div>
+
+                            
+
+                            <!-- 6 Copies for seamless loop -->
+
+                            <div class="gallery-slide"><img src="https://indiaexpress.food/images/cookflame.jpg" alt="Chef cooking with flame"></div>
+
+                            <div class="gallery-slide"><img src="https://indiaexpress.food/images/biryani.jpg" alt="Biryani dish"></div>
+
+                            <div class="gallery-slide"><img src="https://indiaexpress.food/images/palakpaneer.jpg" alt="Palak Paneer dish"></div>
+
+                           <div class="gallery-slide"><img src="https://indiaexpress.food/images/samosas.jpg" alt="Samosas Starter"></div>
+
+                            <div class="gallery-slide"><img src="https://indiaexpress.food/images/spread.jpg" alt="Dinner"></div>
+
+                            <div class="gallery-slide"><img src="https://indiaexpress.food/images/chickpea.jpg" alt="Chickpea Salad"></div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- End Scrolling Gallery -->
+
+
+
+                    <!-- Text Content -->
+
+                    <div class="text-center md:text-left">
+
+                        <h2 class="text-3xl font-bold text-white sm:text-4xl">About India Express</h2>
+
+                        <div class="w-24 h-1 mt-4 bg-amber-500 rounded mx-auto md:ml-0"></div>
+
+                        <p class="mt-8 text-lg text-gray-300 leading-relaxed">
+
+                            Our dishes are inspired by traditional Indian recipes and British curry houses, blending classic spices with a modern touch.
+
+                        </p>
+
+                        <p class="mt-4 text-lg text-gray-300 leading-relaxed">
+
+                            We grind our own spice mixes, prepare our starters and naan fresh every day, and cook every curry with care to ensure an authentic and unforgettable taste.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- 
+
+          Section 3: Menu
+
+        -->
+
+        <section id="menu" class="py-20 md:py-32">
+
+            <div class="container mx-auto max-w-6xl px-4">
+
+                <div class="text-center mb-12">
+
+                    <h2 class="text-3xl font-bold text-white sm:text-4xl">Our Menu</h2>
+
+                    <div class="w-24 h-1 mx-auto mt-4 bg-amber-500 rounded"></div>
+
+                    <p class="mt-4 text-lg text-gray-300">All curries are served with Basmati rice.</p>
+
+                </div>
+
+
+
+                <!-- Tab Buttons -->
+
+                <div class="flex flex-wrap justify-center gap-2 mb-8">
+
+                    <button class="tab-button px-4 py-2 font-semibold text-gray-400 bg-gray-900-custom rounded-t-lg border-b-2 border-transparent transition hover:text-amber-500 active" data-target="starters">Starters</button>
+
+                    <button class="tab-button px-4 py-2 font-semibold text-gray-400 bg-gray-900-custom rounded-t-lg border-b-2 border-transparent transition hover:text-amber-500" data-target="chicken">Chicken Curries</button>
+
+                    <button class="tab-button px-4 py-2 font-semibold text-gray-400 bg-gray-900-custom rounded-t-lg border-b-2 border-transparent transition hover:text-amber-500" data-target="paneer">Paneer Curries</button>
+
+                    <button class="tab-button px-4 py-2 font-semibold text-gray-400 bg-gray-900-custom rounded-t-lg border-b-2 border-transparent transition hover:text-amber-500" data-target="vegan">Vegan Curries</button>
+
+                    <button class="tab-button px-4 py-2 font-semibold text-gray-400 bg-gray-900-custom rounded-t-lg border-b-2 border-transparent transition hover:text-amber-500" data-target="daal">Daal</button>
+
+                    <button class="tab-button px-4 py-2 font-semibold text-gray-400 bg-gray-900-custom rounded-t-lg border-b-2 border-transparent transition hover:text-amber-500" data-target="biryani">Biryani</button>
+
+                    <button class="tab-button px-4 py-2 font-semibold text-gray-400 bg-gray-900-custom rounded-t-lg border-b-2 border-transparent transition hover:text-amber-500" data-target="sides">Sides</button>
+
+                    <button class="tab-button px-4 py-2 font-semibold text-gray-400 bg-gray-900-custom rounded-t-lg border-b-2 border-transparent transition hover:text-amber-500" data-target="extras">Extras</button>
+
+                    <button class="tab-button px-4 py-2 font-semibold text-gray-400 bg-gray-900-custom rounded-t-lg border-b-2 border-transparent transition hover:text-amber-500" data-target="drinks">Drinks</button>
+
+                </div>
+
+
+
+                <!-- Tab Panels -->
+
+                <div>
+
+                    <!-- Starters Panel -->
+
+                    <div id="starters" class="tab-panel active">
+
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-6">
+
+                            
+
+                            <div class="p-4 rounded-lg bg-gray-900-custom shadow-lg flex items-start space-x-4">
+
+                                <img src="/images/menu_images/potato_samosa.png" alt="Potato Samosas" class="w-24 h-24 object-cover rounded-lg flex-shrink-0">
+
+                                <div class="flex-1">
+
+                                    <div class="flex justify-between items-baseline">
+
+                                        <h4 class="text-lg font-semibold text-white">Potato Samosas (5 pcs)</h4>
+
+                                        <span class="text-lg font-semibold text-amber-500 ml-2">$140</span>
+
+                                    </div>
+
+                                    <p class="text-sm text-gray-400 mt-2">Delicious potato and peas mix, caramelized onions, chilli and cilantro.</p>
+
+                                </div>
+
+                            </div>
+
+                            
+
+                            <div class="p-4 rounded-lg bg-gray-900-custom shadow-lg flex items-start space-x-4">
+
+                                <img src="/images/menu_images/cheese_samosa.png" alt="Cheese Samosas" class="w-24 h-24 object-cover rounded-lg flex-shrink-0">
+
+                                <div class="flex-1">
+
+                                    <div class="flex justify-between items-baseline">
+
+                                        <h4 class="text-lg font-semibold text-white">Cheese Samosas (5 pcs)</h4>
+
+                                        <span class="text-lg font-semibold text-amber-500 ml-2">$155</span>
+
+                                    </div>
+
+                                    <p class="text-sm text-gray-400 mt-2">Crunchy triangles filled with fresh goat cheese.</p>
+
+                                </div>
+
+                            </div>
+
+                            
+
+                            <div class="p-4 rounded-lg bg-gray-900-custom shadow-lg flex items-start space-x-4">
+
+                                <img src="/images/menu_images/chicken_samosa.png" alt="Chicken Samosas" class="w-24 h-24 object-cover rounded-lg flex-shrink-0">
+
+                                <div class="flex-1">
+
+                                    <div class="flex justify-between items-baseline">
+
+                                        <h4 class="text-lg font-semibold text-white">Chicken Samosas (5 pcs)</h4>
+
+                                        <span class="text-lg font-semibold text-amber-500 ml-2">$140</span>
+
+                                    </div>
+
+                                    <p class="text-sm text-gray-400 mt-2">Minced marinated chicken with flavours of ginger and coriander.</p>
+
+                                </div>
+
+                            </div>
+
+                            
+
+                            <div class="p-4 rounded-lg bg-gray-900-custom shadow-lg flex items-start space-x-4">
+
+                                <img src="/images/menu_images/col_pakora.png" alt="Cauliflower Pakora" class="w-24 h-24 object-cover rounded-lg flex-shrink-0">
+
+                                <div class="flex-1">
+
+                                    <div class="flex justify-between items-baseline">
+
+                                        <h4 class="text-lg font-semibold text-white">Cauliflower Pakora</h4>
+
+                                        <span class="text-lg font-semibold text-amber-500 ml-2">$150</span>
+
+                                    </div>
+
+                                    <p class="text-sm text-gray-400 mt-2">Covered in a crunchy layer of gram flour, spices and panko. With chutney.</p>
+
+                                </div>
+
+                            </div>
+
+                            
+
+                            <div class="p-4 rounded-lg bg-gray-900-custom shadow-lg flex items-start space-x-4">
+
+                                <img src="/images/menu_images/paneer_pakora.png" alt="Paneer Pakora" class="w-24 h-24 object-cover rounded-lg flex-shrink-0">
+
+                                <div class="flex-1">
+
+                                    <div class="flex justify-between items-baseline">
+
+                                        <h4 class="text-lg font-semibold text-white">Paneer Pakora</h4>
+
+                                        <span class="text-lg font-semibold text-amber-500 ml-2">$190</span>
+
+                                    </div>
+
+                                    <p class="text-sm text-gray-400 mt-2">Paneer cheese in a crunchy layer of gram flour, spices and panko. With chutney.</p>
+
+                                </div>
+
+                            </div>
+
+                            
+
+                            <div class="p-4 rounded-lg bg-gray-900-custom shadow-lg flex items-start space-x-4">
+
+                                <img src="/images/menu_images/chicken_pakora.png" alt="Chicken Pakora" class="w-24 h-24 object-cover rounded-lg flex-shrink-0">
+
+                                <div class="flex-1">
+
+                                    <div class="flex justify-between items-baseline">
+
+                                        <h4 class="text-lg font-semibold text-white">Chicken Pakora</h4>
+
+                                        <span class="text-lg font-semibold text-amber-500 ml-2">$190</span>
+
+                                    </div>
+
+                                    <p class="text-sm text-gray-400 mt-2">Juicy chicken stripes in a crunchy layer of gram flour, spices and panko. With chutney.</p>
+
+                                </div>
+
+                            </div>
+
+                            
+
+                            <div class="p-4 rounded-lg bg-gray-900-custom shadow-lg flex items-start space-x-4">
+
+                                <img src="/images/menu_images/fries.png" alt="Masala Fries" class="w-24 h-24 object-cover rounded-lg flex-shrink-0">
+
+                                <div class="flex-1">
+
+                                    <div class="flex justify-between items-baseline">
+
+                                        <h4 class="text-lg font-semibold text-white">Masala Fries</h4>
+
+                                        <span class="text-lg font-semibold text-amber-500 ml-2">$110</span>
+
+                                    </div>
+
+                                    <p class="text-sm text-gray-400 mt-2">Potato fries tossed in a house blend of spices.</p>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    
+
+                    <!-- Chicken Curries Panel -->
+
+                    <div id="chicken" class="tab-panel">
+
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-6">
+
+                           
+
+                            <div class="p-4 rounded-lg bg-gray-900-custom shadow-lg flex items-start space-x-4">
+
+                                <img src="/images/menu_images/butter_chicken.png" alt="Butter Chicken" class="w-24 h-24 object-cover rounded-lg flex-shrink-0">
+
+                                <div class="flex-1">
+
+                                    <div class="flex justify-between items-baseline">
+
+                                        <h4 class="text-lg font-semibold text-white">Butter Chicken</h4>
+
+                                        <span class="text-lg font-semibold text-amber-500 ml-2">$295</span>
+
+                                    </div>
+
+                                    <p class="text-sm text-gray-400 mt-2">Juicy chicken in a rich, creamy blend of tomatoes, butter and ginger.</p>
+
+                                </div>
+
+                            </div>
+
+                            
+
+                            <div class="p-4 rounded-lg bg-gray-900-custom shadow-lg flex items-start space-x-4">
+
+                                <img src="/images/menu_images/chicken_tikka_masala.png" alt="Chicken Tikka Masala" class="w-24 h-24 object-cover rounded-lg flex-shrink-0">
+
+                                <div class="flex-1">
+
+                                    <div class="flex justify-between items-baseline">
+
+                                        <h4 class="text-lg font-semibold text-white">Chicken Tikka Masala</h4>
+
+                                        <span class="text-lg font-semibold text-amber-500 ml-2">$295</span>
+
+                                    </div>
+
+                                    <p class="text-sm text-gray-400 mt-2">Grilled chicken in a smooth mild sauce with sweet and tangy tomatoes.</p>
+
+                                </div>
+
+                            </div>
+
+                            
+
+                            <div class="p-4 rounded-lg bg-gray-900-custom shadow-lg flex items-start space-x-4">
+
+                                <img src="/images/menu_images/chicken_vindaloo.png" alt="Chicken Vindaloo" class="w-24 h-24 object-cover rounded-lg flex-shrink-0">
+
+                                <div class="flex-1">
+
+                                    <div class="flex justify-between items-baseline">
+
+                                        <h4 class="text-lg font-semibold text-white">Chicken Vindaloo</h4>
+
+                                        <span class="text-lg font-semibold text-amber-500 ml-2">$295</span>
+
+                                    </div>
+
+                                    <p class="text-sm text-gray-400 mt-2">Chicken in a tangy and spicy sauce with roasted spices and chillies.</p>
+
+                                </div>
+
+                            </div>
+
+                            
+
+                            <div class="p-4 rounded-lg bg-gray-900-custom shadow-lg flex items-start space-x-4">
+
+                                <img src="/images/menu_images/chicken_korma.png" alt="Chicken Korma" class="w-24 h-24 object-cover rounded-lg flex-shrink-0">
+
+                                <div class="flex-1">
+
+                                    <div class="flex justify-between items-baseline">
+
+                                        <h4 class="text-lg font-semibold text-white">Chicken Korma</h4>
+
+                                        <span class="text-lg font-semibold text-amber-500 ml-2">$295</span>
+
+                                    </div>
+
+                                    <p class="text-sm text-gray-400 mt-2">Velvety blend of coconut cream, spices, chicken and potatoes. <span class="font-medium text-amber-400">(Contains Peanuts)</span></p>
+
+                                </div>
+
+                            </div>
+
+                            
+
+                            <div class="p-4 rounded-lg bg-gray-900-custom shadow-lg flex items-start space-x-4">
+
+                                <img src="/images/menu_images/palak_chicken.png" alt="Palak Chicken" class="w-24 h-24 object-cover rounded-lg flex-shrink-0">
+
+                                <div class="flex-1">
+
+                                    <div class="flex justify-between items-baseline">
+
+                                        <h4 class="text-lg font-semibold text-white">Palak Chicken</h4>
+
+                                        <span class="text-lg font-semibold text-amber-500 ml-2">$295</span>
+
+                                    </div>
+
+                                    <p class="text-sm text-gray-400 mt-2">Chicken cubes in a flavourful and comforting sauce made of spinach and spiced with cumin.</p>
+
+                                </div>
+
+                            </div>
+
+                            
+
+                            <div class="p-4 rounded-lg bg-gray-900-custom shadow-lg flex items-start space-x-4">
+
+                                <img src="/images/menu_images/chicken_madras.png" alt="Chicken Madras" class="w-24 h-24 object-cover rounded-lg flex-shrink-0">
+
+                                <div class="flex-1">
+
+                                    <div class="flex justify-between items-baseline">
+
+                                        <h4 class="text-lg font-semibold text-white">Chicken Madras</h4>
+
+                                        <span class="text-lg font-semibold text-amber-500 ml-2">$295</span>
+
+                                    </div>
+
+                                    <p class="text-sm text-gray-400 mt-2">Tender chicken in a smooth sauce of tamarind, chilli and fenugreek.</p>
+
+                                </div>
+
+                            </div>
+
+                            
+
+                            <div class="p-4 rounded-lg bg-gray-900-custom shadow-lg flex items-start space-x-4">
+
+                                <img src="/images/menu_images/chicken_jalfrezi.png" alt="Chicken Jalfrezi" class="w-24 h-24 object-cover rounded-lg flex-shrink-0">
+
+                                <div class="flex-1">
+
+                                    <div class="flex justify-between items-baseline">
+
+                                        <h4 class="text-lg font-semibold text-white">Chicken Jalfrezi</h4>
+
+                                        <span class="text-lg font-semibold text-amber-500 ml-2">$295</span>
+
+                                    </div>
+
+                                    <p class="text-sm text-gray-400 mt-2">Chicken, onions, and peppers in a spicy tomato-based sauce with cumin and mustard seeds.</p>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- Paneer Curries Panel -->
+
+                    <div id="paneer" class="tab-panel">
+
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-6">
+
+                            
+
+                            <div class="p-4 rounded-lg bg-gray-900-custom shadow-lg flex items-start space-x-4">
+
+                                <img src="/images/menu_images/palak_paneer.png" alt="Palak Paneer" class="w-24 h-24 object-cover rounded-lg flex-shrink-0">
+
+                                <div class="flex-1">
+
+                                    <div class="flex justify-between items-baseline">
+
+                                        <h4 class="text-lg font-semibold text-white">Palak Paneer</h4>
+
+                                        <span class="text-lg font-semibold text-amber-500 ml-2">$295</span>
+
+                                    </div>
+
+                                    <p class="text-sm text-gray-400 mt-2">Grilled paneer cubes in a flavourful spinach sauce spiced with cumin.</p>
+
+                                </div>
+
+                            </div>
+
+                            
+
+                            <div class="p-4 rounded-lg bg-gray-900-custom shadow-lg flex items-start space-x-4">
+
+                                <img src="/images/menu_images/butter_paneer.png" alt="Butter Paneer" class="w-24 h-24 object-cover rounded-lg flex-shrink-0">
+
+                                <div class="flex-1">
+
+                                    <div class="flex justify-between items-baseline">
+
+                                        <h4 class="text-lg font-semibold text-white">Butter Paneer</h4>
+
+                                        <span class="text-lg font-semibold text-amber-500 ml-2">$295</span>
+
+                                    </div>
+
+                                    <p class="text-sm text-gray-400 mt-2">Rich, creamy sauce of tomatoes, butter and ginger over grilled paneer.</p>
+
+                                </div>
+
+                            </div>
+
+                            
+
+                            <div class="p-4 rounded-lg bg-gray-900-custom shadow-lg flex items-start space-x-4">
+
+                                <img src="/images/menu_images/paneer_tikka_masala.png" alt="Paneer Tikka Masala" class="w-24 h-24 object-cover rounded-lg flex-shrink-0">
+
+                                <div class="flex-1">
+
+                                    <div class="flex justify-between items-baseline">
+
+                                        <h4 class="text-lg font-semibold text-white">Paneer Tikka Masala</h4>
+
+                                        <span class="text-lg font-semibold text-amber-500 ml-2">$295</span>
+
+                                    </div>
+
+                                    <p class="text-sm text-gray-400 mt-2">Grilled paneer in a smooth mild sauce with sweet and tangy tomatoes.</p>
+
+                                </div>
+
+                            </div>
+
+                            
+
+                            <div class="p-4 rounded-lg bg-gray-900-custom shadow-lg flex items-start space-x-4">
+
+                                <img src="/images/menu_images/paneer_korma.png" alt="Paneer Korma" class="w-24 h-24 object-cover rounded-lg flex-shrink-0">
+
+                                <div class="flex-1">
+
+                                    <div class="flex justify-between items-baseline">
+
+                                        <h4 class="text-lg font-semibold text-white">Paneer Korma</h4>
+
+                                        <span class="text-lg font-semibold text-amber-500 ml-2">$295</span>
+
+                                    </div>
+
+                                    <p class="text-sm text-gray-400 mt-2">Velvety blend of coconut cream, spices, paneer and potatoes. <span class="font-medium text-amber-400">(Contains Peanuts)</span></p>
+
+                                </div>
+
+                            </div>
+
+                            
+
+                            <div class="p-4 rounded-lg bg-gray-900-custom shadow-lg flex items-start space-x-4">
+
+                                <img src="/images/menu_images/paneer_jalfrezi.png" alt="Paneer Jalfrezi" class="w-24 h-24 object-cover rounded-lg flex-shrink-0">
+
+                                <div class="flex-1">
+
+                                    <div class="flex justify-between items-baseline">
+
+                                        <h4 class="text-lg font-semibold text-white">Paneer Jalfrezi</h4>
+
+                                        <span class="text-lg font-semibold text-amber-500 ml-2">$295</span>
+
+                                    </div>
+
+                                    <p class="text-sm text-gray-400 mt-2">Paneer, onions, and peppers in a spicy tomato-based sauce with cumin and mustard seeds.</p>
+
+                                </div>
+
+                            </div>
+
+                            
+
+                            <div class="p-4 rounded-lg bg-gray-900-custom shadow-lg flex items-start space-x-4">
+
+                                <img src="/images/menu_images/paneer_vindaloo.png" alt="Paneer Vindaloo" class="w-24 h-24 object-cover rounded-lg flex-shrink-0">
+
+                                <div class="flex-1">
+
+                                    <div class="flex justify-between items-baseline">
+
+                                        <h4 class="text-lg font-semibold text-white">Paneer Vindaloo</h4>
+
+                                        <span class="text-lg font-semibold text-amber-500 ml-2">$295</span>
+
+                                    </div>
+
+                                    <p class="text-sm text-gray-400 mt-2">Paneer in a tangy and spicy sauce with roasted spices and chillies.</p>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- Vegan Curries Panel -->
+
+                    <div id="vegan" class="tab-panel">
+
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-6">
+
+                            
+
+                            <div class="p-4 rounded-lg bg-gray-900-custom shadow-lg flex items-start space-x-4">
+
+                                <img src="/images/menu_images/eggplant_madras.png" alt="Eggplant Madras" class="w-24 h-24 object-cover rounded-lg flex-shrink-0">
+
+                                <div class="flex-1">
+
+                                    <div class="flex justify-between items-baseline">
+
+                                        <h4 class="text-lg font-semibold text-white">Eggplant Madras</h4>
+
+                                        <span class="text-lg font-semibold text-amber-500 ml-2">$295</span>
+
+                                    </div>
+
+                                    <p class="text-sm text-gray-400 mt-2">Soft eggplant in a hot, tangy sauce with tamarind, chillies, and fenugreek.</p>
+
+                                </div>
+
+                            </div>
+
+                            
+
+                            <div class="p-4 rounded-lg bg-gray-900-custom shadow-lg flex items-start space-x-4">
+
+                                <img src="/images/menu_images/veg_korma.png" alt="Vegetable Korma" class="w-24 h-24 object-cover rounded-lg flex-shrink-0">
+
+                                <div class="flex-1">
+
+                                    <div class="flex justify-between items-baseline">
+
+                                        <h4 class="text-lg font-semibold text-white">Vegetable Korma</h4>
+
+                                        <span class="text-lg font-semibold text-amber-500 ml-2">$295</span>
+
+                                    </div>
+
+                                    <p class="text-sm text-gray-400 mt-2">Velvety blend of coconut cream and spices over broccoli, cauliflower, and potatoes. <span class="font-medium text-amber-400">(Contains Peanuts)</span></p>
+
+                                </div>
+
+                            </div>
+
+                            
+
+                            <div class="p-4 rounded-lg bg-gray-900-custom shadow-lg flex items-start space-x-4">
+
+                                <img src="/images/menu_images/aloo_vindaloo.png" alt="Aloo Vindaloo" class="w-24 h-24 object-cover rounded-lg flex-shrink-0">
+
+                                <div class="flex-1">
+
+                                    <div class="flex justify-between items-baseline">
+
+                                        <h4 class="text-lg font-semibold text-white">Aloo Vindaloo</h4>
+
+                                        <span class="text-lg font-semibold text-amber-500 ml-2">$295</span>
+
+                                    </div>
+
+                                    <p class="text-sm text-gray-400 mt-2">Potatoes and peas in a tangy and spicy sauce with roasted spices and chillies. (Very Spicy)</p>
+
+                                </div>
+
+                            </div>
+
+                            
+
+                            <div class="p-4 rounded-lg bg-gray-900-custom shadow-lg flex items-start space-x-4">
+
+                                <img src="/images/menu_images/bombay_potatoes.png" alt="Bombay Potatoes" class="w-24 h-24 object-cover rounded-lg flex-shrink-0">
+
+                                <div class="flex-1">
+
+                                    <div class="flex justify-between items-baseline">
+
+                                        <h4 class="text-lg font-semibold text-white">Bombay Potatoes</h4>
+
+                                        <span class="text-lg font-semibold text-amber-500 ml-2">$295</span>
+
+                                    </div>
+
+                                    <p class="text-sm text-gray-400 mt-2">Potatoes in a tomato-onion blend with cumin and mustard seeds.</p>
+
+                                </div>
+
+                            </div>
+
+                            
+
+                            <div class="p-4 rounded-lg bg-gray-900-custom shadow-lg flex items-start space-x-4">
+
+                                <img src="/images/menu_images/dal_fry.png" alt="Dal Fry" class="w-24 h-24 object-cover rounded-lg flex-shrink-0">
+
+                                <div class="flex-1">
+
+                                    <div class="flex justify-between items-baseline">
+
+                                        <h4 class="text-lg font-semibold text-white">Dal Fry</h4>
+
+                                        <span class="text-lg font-semibold text-amber-500 ml-2">$295</span>
+
+                                    </div>
+
+                                    <p class="text-sm text-gray-400 mt-2">Rustic, comforting dish made with brown lentils and earthy flavours.</p>
+
+                                </div>
+
+                            </div>
+
+                            
+
+                            <div class="p-4 rounded-lg bg-gray-900-custom shadow-lg flex items-start space-x-4">
+
+                                <img src="/images/menu_images/chana_masala.png" alt="Chana Masala" class="w-24 h-24 object-cover rounded-lg flex-shrink-0">
+
+                                <div class="flex-1">
+
+                                    <div class="flex justify-between items-baseline">
+
+                                        <h4 class="text-lg font-semibold text-white">Chana Masala</h4>
+
+                                        <span class="text-lg font-semibold text-amber-500 ml-2">$295</span>
+
+                                    </div>
+
+                                    <p class="text-sm text-gray-400 mt-2">Gently cooked chickpeas in a tomato based sauce with garam masala.</p>
+
+                                </div>
+
+                            </div>
+
+                            
+
+                            <div class="p-4 rounded-lg bg-gray-900-custom shadow-lg flex items-start space-x-4">
+
+                                <img src="/images/menu_images/aloo_palak.png" alt="Aloo Palak" class="w-24 h-24 object-cover rounded-lg flex-shrink-0">
+
+                                <div class="flex-1">
+
+                                    <div class="flex justify-between items-baseline">
+
+                                        <h4 class="text-lg font-semibold text-white">Aloo Palak</h4>
+
+                                        <span class="text-lg font-semibold text-amber-500 ml-2">$295</span>
+
+                                    </div>
+
+                                    <p class="text-sm text-gray-400 mt-2">Tender potatoes in a delicious spinach-based curry sauce.</p>
+
+                                </div>
+
+                            </div>
+
+                            
+
+                            <div class="p-4 rounded-lg bg-gray-900-custom shadow-lg flex items-start space-x-4">
+
+                                <img src="/images/menu_images/veg_jalfrezi.png" alt="Vegetable Jalfrezi" class="w-24 h-24 object-cover rounded-lg flex-shrink-0">
+
+                                <div class="flex-1">
+
+                                    <div class="flex justify-between items-baseline">
+
+                                        <h4 class="text-lg font-semibold text-white">Vegetable Jalfrezi</h4>
+
+                                        <span class="text-lg font-semibold text-amber-500 ml-2">$295</span>
+
+                                    </div>
+
+                                    <p class="text-sm text-gray-400 mt-2">Cauliflower, potatoes, onions, and peppers in a spicy tomato-based sauce.</p>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- Daal Panel -->
+
+                    <div id="daal" class="tab-panel">
+
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-6">
+
+                            
+
+                            <div class="p-4 rounded-lg bg-gray-900-custom shadow-lg flex items-start space-x-4">
+
+                                <img src="/images/menu_images/dal_makhani.png" alt="Daal Makhani" class="w-24 h-24 object-cover rounded-lg flex-shrink-0">
+
+                                <div class="flex-1">
+
+                                    <div class="flex justify-between items-baseline">
+
+                                        <h4 class="text-lg font-semibold text-white">Daal Makhani</h4>
+
+                                        <span class="text-lg font-semibold text-amber-500 ml-2">$325</span>
+
+                                    </div>
+
+                                    <p class="text-sm text-gray-400 mt-2">Black urad dal (lentils) cooked in a creamy and buttery sauce.</p>
+
+                                </div>
+
+                            </div>
+
+                            
+
+                            <div class="p-4 rounded-lg bg-gray-900-custom shadow-lg flex items-start space-x-4">
+
+                                <img src="/images/menu_images/dal_fry.png" alt="Daal Fry" class="w-24 h-24 object-cover rounded-lg flex-shrink-0">
+
+                                <div class="flex-1">
+
+                                    <div class="flex justify-between items-baseline">
+
+                                        <h4 class="text-lg font-semibold text-white">Daal Fry</h4>
+
+                                        <span class="text-lg font-semibold text-amber-500 ml-2">$295</span>
+
+                                    </div>
+
+                                    <p class="text-sm text-gray-400 mt-2">Rustic dish made with brown lentils, totally comforting with earthy flavours.</p>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- Biryani Panel -->
+
+                    <div id="biryani" class="tab-panel">
+
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-6">
+
+                            
+
+                            <div class="p-4 rounded-lg bg-gray-900-custom shadow-lg flex items-start space-x-4">
+
+                                <img src="/images/menu_images/veg_biryani.png" alt="Vegetable Biryani" class="w-24 h-24 object-cover rounded-lg flex-shrink-0">
+
+                                <div class="flex-1">
+
+                                    <div class="flex justify-between items-baseline">
+
+                                        <h4 class="text-lg font-semibold text-white">Vegetable Biryani</h4>
+
+                                        <span class="text-lg font-semibold text-amber-500 ml-2">$285</span>
+
+                                    </div>
+
+                                    <p class="text-sm text-gray-400 mt-2">Aromatic rice with mixed vegetables in our sweet and sour masala.</p>
+
+                                </div>
+
+                            </div>
+
+                            
+
+                            <div class="p-4 rounded-lg bg-gray-900-custom shadow-lg flex items-start space-x-4">
+
+                                <img src="/images/menu_images/paneer_biryani.png" alt="Paneer Biryani" class="w-24 h-24 object-cover rounded-lg flex-shrink-0">
+
+                                <div class="flex-1">
+
+                                    <div class="flex justify-between items-baseline">
+
+                                        <h4 class="text-lg font-semibold text-white">Paneer Biryani</h4>
+
+                                        <span class="text-lg font-semibold text-amber-500 ml-2">$285</span>
+
+                                    </div>
+
+                                    <p class="text-sm text-gray-400 mt-2">Aromatic rice with grilled paneer cubes in our sweet and sour masala.</p>
+
+                                </div>
+
+                            </div>
+
+                            
+
+                            <div class="p-4 rounded-lg bg-gray-900-custom shadow-lg flex items-start space-x-4">
+
+                                <img src="/images/menu_images/chicken_biryani.png" alt="Chicken Biryani" class="w-24 h-24 object-cover rounded-lg flex-shrink-0">
+
+                                <div class="flex-1">
+
+                                    <div class="flex justify-between items-baseline">
+
+                                        <h4 class="text-lg font-semibold text-white">Chicken Biryani</h4>
+
+                                        <span class="text-lg font-semibold text-amber-500 ml-2">$285</span>
+
+                                    </div>
+
+                                    <p class="text-sm text-gray-400 mt-2">Aromatic rice with grilled chicken cubes in our sweet and sour masala.</p>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- Sides Panel -->
+
+                    <div id="sides" class="tab-panel">
+
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-6">
+
+                            
+
+                            <div class="p-4 rounded-lg bg-gray-900-custom shadow-lg flex items-start space-x-4">
+
+                                <img src="/images/menu_images/plain_naan.png" alt="Plain Naan" class="w-24 h-24 object-cover rounded-lg flex-shrink-0">
+
+                                <div class="flex-1">
+
+                                    <div class="flex justify-between items-baseline">
+
+                                        <h4 class="text-lg font-semibold text-white">Plain Naan</h4>
+
+                                        <span class="text-lg font-semibold text-amber-500 ml-2">$45</span>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                            
+
+                            <div class="p-4 rounded-lg bg-gray-900-custom shadow-lg flex items-start space-x-4">
+
+                                <img src="/images/menu_images/butter_naan.png" alt="Butter Naan" class="w-24 h-24 object-cover rounded-lg flex-shrink-0">
+
+                                <div class="flex-1">
+
+                                    <div class="flex justify-between items-baseline">
+
+                                        <h4 class="text-lg font-semibold text-white">Butter Naan</h4>
+
+                                        <span class="text-lg font-semibold text-amber-500 ml-2">$45</span>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                            
+
+                            <div class="p-4 rounded-lg bg-gray-900-custom shadow-lg flex items-start space-x-4">
+
+                                <img src="/images/menu_images/garlic_butter_naan.png" alt="Garlic Butter Naan" class="w-24 h-24 object-cover rounded-lg flex-shrink-0">
+
+                                <div class="flex-1">
+
+                                    <div class="flex justify-between items-baseline">
+
+                                        <h4 class="text-lg font-semibold text-white">Garlic Butter Naan</h4>
+
+                                        <span class="text-lg font-semibold text-amber-500 ml-2">$45</span>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                            
+
+                            <div class="p-4 rounded-lg bg-gray-900-custom shadow-lg flex items-start space-x-4">
+
+                                <img src="/images/menu_images/basmati.png" alt="Basmati Rice" class="w-24 h-24 object-cover rounded-lg flex-shrink-0">
+
+                                <div class="flex-1">
+
+                                    <div class="flex justify-between items-baseline">
+
+                                        <h4 class="text-lg font-semibold text-white">Basmati Rice</h4>
+
+                                        <span class="text-lg font-semibold text-amber-500 ml-2">$75</span>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                            
+
+                            <div class="p-4 rounded-lg bg-gray-900-custom shadow-lg flex items-start space-x-4">
+
+                                <img src="/images/menu_images/onion_salad.png" alt="Onion Salad" class="w-24 h-24 object-cover rounded-lg flex-shrink-0">
+
+                                <div class="flex-1">
+
+                                    <div class="flex justify-between items-baseline">
+
+                                        <h4 class="text-lg font-semibold text-white">Onion Salad</h4>
+
+                                        <span class="text-lg font-semibold text-amber-500 ml-2">$35</span>
+
+                                    </div>
+
+                                    <p class="text-sm text-gray-400 mt-2">Onion, coriander, lemon juice, and masala. (Ask for spicy)</p>
+
+                                </div>
+
+                            </div>
+
+                            
+
+                            <div class="p-4 rounded-lg bg-gray-900-custom shadow-lg flex items-start space-x-4">
+
+                                <img src="/images/menu_images/chickpea_salad.png" alt="Chickpea Salad" class="w-24 h-24 object-cover rounded-lg flex-shrink-0">
+
+                                <div class="flex-1">
+
+                                    <div class="flex justify-between items-baseline">
+
+                                        <h4 class="text-lg font-semibold text-white">Chickpea Salad</h4>
+
+                                        <span class="text-lg font-semibold text-amber-500 ml-2">$120</span>
+
+                                    </div>
+
+                                    <p class="text-sm text-gray-400 mt-2">Chickpeas, tomatoes, onion, coriander, lemon juice, and chaat masala.</p>
+
+                                </div>
+
+                            </div>
+
+                            
+
+                            <div class="p-4 rounded-lg bg-gray-900-custom shadow-lg flex items-start space-x-4">
+
+                                <img src="/images/menu_images/raita.png" alt="Raita" class="w-24 h-24 object-cover rounded-lg flex-shrink-0">
+
+                                <div class="flex-1">
+
+                                    <div class="flex justify-between items-baseline">
+
+                                        <h4 class="text-lg font-semibold text-white">Raita</h4>
+
+                                        <span class="text-lg font-semibold text-amber-500 ml-2">$35 / $70</span>
+
+                                    </div>
+
+                                    <p class="text-sm text-gray-400 mt-2">Yogurt, cucumber and spices. (Small or Large)</p>
+
+                                </div>
+
+                            </div>
+
+                            
+
+                            <div class="p-4 rounded-lg bg-gray-900-custom shadow-lg flex items-start space-x-4">
+
+                                <img src="/images/menu_images/yoghurt.png" class="w-24 h-24 object-cover rounded-lg flex-shrink-0">
+
+                                <div class="flex-1">
+
+                                    <div class="flex justify-between items-baseline">
+
+                                        <h4 class="text-lg font-semibold text-white">Yoghurt</h4>
+
+                                        <span class="text-lg font-semibold text-amber-500 ml-2">$35 / $70</span>
+
+                                    </div>
+
+                                    <p class="text-sm text-gray-400 mt-2">Plain natural yoghurt. (Small or Large)</p>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    
+
+                    <!-- Extras Panel -->
+
+                    <div id="extras" class="tab-panel">
+
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-6">
+
+                            
+
+                            <div class="p-4 rounded-lg bg-gray-900-custom shadow-lg flex items-start space-x-4">
+
+                                <img src="/images/menu_images/mint.png" alt="Mint & Coriander Chutney" class="w-24 h-24 object-cover rounded-lg flex-shrink-0">
+
+                                <div class="flex-1">
+
+                                    <div class="flex justify-between items-baseline">
+
+                                        <h4 class="text-lg font-semibold text-white">Mint & Coriander Chutney (2oz)</h4>
+
+                                        <span class="text-lg font-semibold text-amber-500 ml-2">$35</span>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                            
+
+                            <div class="p-4 rounded-lg bg-gray-900-custom shadow-lg flex items-start space-x-4">
+
+                                <img src="/images/menu_images/mango.png" alt="Mango & Ginger Chutney" class="w-24 h-24 object-cover rounded-lg flex-shrink-0">
+
+                                <div class="flex-1">
+
+                                    <div class="flex justify-between items-baseline">
+
+                                        <h4 class="text-lg font-semibold text-white">Mango & Ginger Chutney (2oz)</h4>
+
+                                        <span class="text-lg font-semibold text-amber-500 ml-2">$35</span>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                            
+
+                            <div class="p-4 rounded-lg bg-gray-900-custom shadow-lg flex items-start space-x-4">
+
+                                <img src="/images/menu_images/mint_yoghurt.png" alt="Mint & Yoghurt Chutney" class="w-24 h-24 object-cover rounded-lg flex-shrink-0">
+
+                                <div class="flex-1">
+
+                                    <div class="flex justify-between items-baseline">
+
+                                        <h4 class="text-lg font-semibold text-white">Mint & Yoghurt Chutney (2oz)</h4>
+
+                                        <span class="text-lg font-semibold text-amber-500 ml-2">$35</span>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                            
+
+                            <div class="p-4 rounded-lg bg-gray-900-custom shadow-lg flex items-start space-x-4">
+
+                                <img src="/images/menu_images/tamarind.png" alt="Tamarind Chutney" class="w-24 h-24 object-cover rounded-lg flex-shrink-0">
+
+                                <div class="flex-1">
+
+                                    <div class="flex justify-between items-baseline">
+
+                                        <h4 class="text-lg font-semibold text-white">Tamarind Chutney (2oz)</h4>
+
+                                        <span class="text-lg font-semibold text-amber-500 ml-2">$35</span>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                    </div>
+
+                    </div>
+
+                   <!-- Drinks Panel -->
+
+                    <div id="drinks" class="tab-panel">
+
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-6">
+
+                            
+
+                            
+
+                            
+
+                            <div class="p-4 rounded-lg bg-gray-900-custom shadow-lg flex items-start space-x-4">
+
+                                <img src="/images/menu_images/coca.png" alt="Soda" class="w-24 h-24 object-cover rounded-lg flex-shrink-0">
+
+                                <div class="flex-1">
+
+                                    <div class="flex justify-between items-baseline">
+
+                                        <h4 class="text-lg font-semibold text-white">Coca Cola / Light / Sprite</h4>
+
+                                        <span class="text-lg font-semibold text-amber-500 ml-2">$40</span>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                            
+
+                            <div class="p-4 rounded-lg bg-gray-900-custom shadow-lg flex items-start space-x-4">
+
+                                <img src="/images/menu_images/coconut.png" alt="Coconut Water" class="w-24 h-24 object-cover rounded-lg flex-shrink-0">
+
+                                <div class="flex-1">
+
+                                    <div class="flex justify-between items-baseline">
+
+                                        <h4 class="text-lg font-semibold text-white">Coconut Water</h4>
+
+                                        <span class="text-lg font-semibold text-amber-500 ml-2">$45</span>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                            
+
+                            <div class="p-4 rounded-lg bg-gray-900-custom shadow-lg flex items-start space-x-4">
+
+                                <img src="/images/menu_images/sparkling.png" alt="Sparkling Water" class="w-24 h-24 object-cover rounded-lg flex-shrink-0">
+
+                                <div class="flex-1">
+
+                                    <div class="flex justify-between items-baseline">
+
+                                        <h4 class="text-lg font-semibold text-white">Sparkling Water</h4>
+
+                                        <span class="text-lg font-semibold text-amber-500 ml-2">$40</span>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                            
+
+                            <div class="p-4 rounded-lg bg-gray-900-custom shadow-lg flex items-start space-x-4">
+
+                                <img src="/images/menu_images/still.png" alt="Still Water" class="w-24 h-24 object-cover rounded-lg flex-shrink-0">
+
+                                <div class="flex-1">
+
+                                    <div class="flex justify-between items-baseline">
+
+                                        <h4 class="text-lg font-semibold text-white">Still Water</h4>
+
+                                        <span class="text-lg font-semibold text-amber-500 ml-2">$25</span>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                            
+
+                            <div class="p-4 rounded-lg bg-gray-900-custom shadow-lg flex items-start space-x-4">
+
+                                <img src="/images/menu_images/pellegrino.png" alt="San Pellegrino" class="w-24 h-24 object-cover rounded-lg flex-shrink-0">
+
+                                <div class="flex-1">
+
+                                    <div class="flex justify-between items-baseline">
+
+                                        <h4 class="text-lg font-semibold text-white">San Pellegrino (Assorted)</h4>
+
+                                        <span class="text-lg font-semibold text-amber-500 ml-2">$75</span>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                            
+
+                            <div class="p-4 rounded-lg bg-gray-900-custom shadow-lg flex items-start space-x-4">
+
+                                <img src="/images/menu_images/melisa.png" alt="Flavored Sparkling Water" class="w-24 h-24 object-cover rounded-lg flex-shrink-0">
+
+                                <div class="flex-1">
+
+                                    <div class="flex justify-between items-baseline">
+
+                                        <h4 class="text-lg font-semibold text-white">Flavored Sparkling Water (Assorted)</h4>
+
+                                        <span class="text-lg font-semibold text-amber-500 ml-2">$60</span>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- 
+
+          Section 4: Contact & Location
+
+        -->
+
+        <section id="contact" class="py-20 md:py-32 bg-gray-950-custom">
+
+            <div class="container mx-auto max-w-6xl px-4">
+
+                <div class="text-center mb-16">
+
+                    <h2 class="text-3xl font-bold text-white sm:text-4xl">Contact & Location</h2>
+
+                    <div class="w-24 h-1 mx-auto mt-4 bg-amber-500 rounded"></div>
+
+                    <p class="mt-4 text-lg text-gray-300">Order ahead for pickup or get it delivered!</p>
+
+                </div>
+
+
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+
+                    
+
+                    <!-- Contact Info Column -->
+
+                    <div class="space-y-6">
+
+                        
+
+                        <!-- Address -->
+
+                        <div class="flex items-start space-x-4">
+
+                            <div class="flex-shrink-0 w-12 h-12 bg-gray-900-custom rounded-full flex items-center justify-center">
+
+                                <svg class="w-6 h-6 text-amber-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a2 2 0 01-2.828 0L6.172 16.5a4 4 0 010-5.656L10.586 6.5a2 2 0 012.828 0l4.243 4.243a4 4 0 010 5.656z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+
+                            </div>
+
+                            <div>
+
+                                <h4 class="text-xl font-semibold text-white">Our Address</h4>
+
+                                <p class="text-gray-300">Calle Sol Oriente, Mza 19 Lote 9, Local 1, Tulum Centro</p>
+
+                                <p class="text-gray-300">77760 Tulum, Q.R., Mexico</p>
+
+                            </div>
+
+                        </div>
+
+
+
+                        <!-- Hours -->
+
+                        <div class="flex items-start space-x-4">
+
+                            <div class="flex-shrink-0 w-12 h-12 bg-gray-900-custom rounded-full flex items-center justify-center">
+
+                                <svg class="w-6 h-6 text-amber-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+
+                            </div>
+
+                            <div>
+
+                                <h4 class="text-xl font-semibold text-white">Opening Hours</h4>
+
+                                <p class="text-gray-300">Tuesday to Sunday</p>
+
+                                <p class="text-gray-300">2:00 PM - 10:00 PM</p>
+
+                            </div>
+
+                        </div>
+
+
+
+                        <!-- WhatsApp Pickup -->
+
+                        <div class="flex items-start space-x-4">
+
+                            <div class="flex-shrink-0 w-12 h-12 bg-gray-900-custom rounded-full flex items-center justify-center">
+
+                                <svg class="w-6 h-6 text-green-500" fill="currentColor" viewBox="0 0 24 24">
+
+                                    <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.0-6.556 5.333-11.891 11.893-11.891 3.181.0 6.167 1.24 8.413 3.488 2.245 2.248 3.487 5.235 3.487 8.413.0 6.557-5.335 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.451-4.437-9.887-9.889-9.888-5.451 0-9.887 4.434-9.889 9.888.001 2.228.651 4.385 1.838 6.215l-.341 1.236 1.252-.328z" />
+
+                                </svg>
+
+                            </div>
+
+                            <div>
+
+                                <h4 class="text-xl font-semibold text-white">Order for Pickup</h4>
+
+                                <a href="https://wa.me/9842317928" target="_blank" rel="noopener noreferrer" class="text-lg text-green-400 transition-colors hover:text-green-300">
+
+                                    +984 231 7928
+
+                                </a>
+
+                            </div>
+
+                        </div>
+
+
+
+                        <!-- Tomato.mx Delivery -->
+
+                        <div class="flex items-start space-x-4">
+
+                            <div class="flex-shrink-0 w-12 h-12 bg-gray-900-custom rounded-full flex items-center justify-center">
+
+                                <svg class="w-6 h-6 text-red-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"></path></svg>
+
+                            </div>
+
+                            <div>
+
+                                <h4 class="text-xl font-semibold text-white">Order Delivery</h4>
+
+                                <a href="https://tomato.mx/india-express-curry-house" target="_blank" rel="noopener noreferrer" class="text-lg text-red-400 transition-colors hover:text-red-300">
+
+                                    Order on Tomato.mx
+
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    
+
+                    <!-- Map Column -->
+
+                    <div class="rounded-lg overflow-hidden shadow-2xl map-container h-96 md:h-full">
+
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3734.252003881513!2d-87.45939282496739!3d20.21133271427501!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8f4fd159d402bdeb%3A0x5cf2b98e40ec056!2sIndia%20Express%20Curry%20House!5e0!3m2!1sen!2sus!4v1715000000000!5m2!1sen!2sus" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+    </main>
+
+
+
+    <!-- 
+
+      Footer
+
+    -->
+
+    <footer class="py-10 bg-gray-950-custom">
+
+        <div class="container mx-auto max-w-6xl px-4 text-center text-gray-400">
+
+            <p>&copy; 2025 India Express Tulum. All rights reserved. Since 2020</p>
+
+        </div>
+
+        
+
+        
+
+        <!-- Mobile Social Icons -->
+
+<div class="flex md:hidden justify-center space-x-6 mt-6">
+
+  <!-- Instagram -->
+
+  <a href="https://www.instagram.com/indiaexpress.tulum" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-pink-500 transition">
+
+    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+
+      <path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2zm0 1.5A4.25 4.25 0 0 0 3.5 7.75v8.5A4.25 4.25 0 0 0 7.75 20.5h8.5a4.25 4.25 0 0 0 4.25-4.25v-8.5A4.25 4.25 0 0 0 16.25 3.5h-8.5zm4.25 3.25a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 1.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7zm5.5-.75a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/>
+
+    </svg>
+
+  </a>
+
+
+
+  <!-- Facebook -->
+
+  <a href="https://www.facebook.com/indiaexpresstulum/" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-blue-500 transition">
+
+    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+
+      <path d="M22 12a10 10 0 1 0-11.5 9.9v-7h-2v-3h2v-2.3c0-2 1.2-3.2 3-3.2.9 0 1.8.16 1.8.16v2h-1c-1 0-1.3.63-1.3 1.3V12h2.2l-.35 3h-1.85v7A10 10 0 0 0 22 12"/>
+
+    </svg>
+
+  </a>
+
+
+
+</div>
+
+
+
+        
+
+    </footer>
+
+
+
+    <!-- 
+
+      JavaScript for Tabs
+
+    -->
+
+    <script>
+
+        document.addEventListener('DOMContentLoaded', () => {
+
+            const tabs = document.querySelectorAll('.tab-button');
+
+            const panels = document.querySelectorAll('.tab-panel');
+
+
+
+            tabs.forEach(tab => {
+
+                tab.addEventListener('click', () => {
+
+                    const targetPanelId = tab.getAttribute('data-target');
+
+                    const targetPanel = document.getElementById(targetPanelId);
+
+
+
+                    // Deactivate all tabs
+
+                    tabs.forEach(t => {
+
+                        t.classList.remove('active', 'text-amber-500', 'border-amber-500');
+
+                        t.classList.add('text-gray-400', 'border-transparent');
+
+                    });
+
+
+
+                    // Activate clicked tab
+
+                    tab.classList.add('active', 'text-amber-500', 'border-amber-500');
+
+                    tab.classList.remove('text-gray-400', 'border-transparent');
+
+
+
+                    // Deactivate all panels
+
+                    panels.forEach(p => {
+
+                        p.classList.remove('active');
+
+                    });
+
+
+
+                    // Activate target panel
+
+                    if (targetPanel) {
+
+                        targetPanel.classList.add('active');
+
+                    }
+
+                });
+
+            });
+
+        });
+
+    </script>
+
+
+
+</body>
+
+
+
+</html>
+
+
+
+
+
+
+

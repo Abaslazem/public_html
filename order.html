@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+
+<html lang="en" class="scroll-smooth">
+
+
+
+<head>
+
+  <!-- Metadata identical to index.html -->
+
+  <meta name="description" content="India Express Curry House – Authentic British Indian takeaway in Tulum. Order via WhatsApp or Tomato.mx. Fresh, flavorful curries, samosas, and biryanis made daily." />
+
+  <meta property="og:title" content="India Express Curry House - Tulum" />
+
+  <meta property="og:description" content="Authentic British Indian Food in Tulum. Order via WhatsApp or Tomato.mx." />
+
+  <meta property="og:image" content="https://indiaexpress.food/images/cover.png" />
+
+  <meta property="og:type" content="restaurant" />
+
+  <meta name="keywords" content="India Express Tulum, Indian restaurant Tulum, Curry House Tulum, Indian takeaway Tulum" />
+
+  <link rel="icon" href="images/favicon.ico" />
+
+
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Order Online - India Express Curry House</title>
+
+
+
+  <!-- Tailwind + Fonts -->
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+
+
+  <!-- JSON-LD -->
+
+  <script type="application/ld+json">
+
+  {
+
+    "@context": "https://schema.org",
+
+    "@type": "Restaurant",
+
+    "name": "India Express Curry House",
+
+    "address": {
+
+      "@type": "PostalAddress",
+
+      "streetAddress": "Calle Sol Oriente Mza 19 lote 9, local 1, Tulum Centro",
+
+      "addressLocality": "Tulum",
+
+      "addressRegion": "Q.R.",
+
+      "postalCode": "77760",
+
+      "addressCountry": "MX"
+
+    },
+
+    "telephone": "+52 984 231 7928",
+
+    "servesCuisine": "Indian",
+
+    "priceRange": "$$",
+
+    "url": "https://indiaexpress.food",
+
+    "image": "https://indiaexpress.food/images/cover.png"
+
+  }
+
+  </script>
+
+
+
+  <style>
+
+    /* Base styling copied from index.html */
+
+    body {
+
+      font-family: 'Inter', sans-serif;
+
+      background-color: #121212;
+
+      color: #E0E0E0;
+
+    }
+
+    .bg-gray-950-custom { background-color: #1a1a1a; }
+
+    .bg-gray-900-custom { background-color: #2a2a2a; }
+
+
+
+    @media (max-width: 640px) {
+
+      #order {
+
+        background-image: url('images/cover-mobile.png') !important;
+
+        background-position: top center;
+
+        background-size: cover;
+
+      }
+
+    }
+
+  </style>
+
+
+
+  <!-- Google Analytics -->
+
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-EF53HPLT08"></script>
+
+  <script>
+
+    window.dataLayer = window.dataLayer || [];
+
+    function gtag(){dataLayer.push(arguments);}
+
+    gtag('js', new Date());
+
+    gtag('config', 'G-EF53HPLT08', { 'debug_mode': false });
+
+  </script>
+
+
+
+  <!-- Favicons -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon/favicon-32x32.png">
+
+  <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon/favicon-16x16.png">
+
+  <link rel="shortcut icon" href="/images/favicon/favicon.ico" type="image/x-icon">
+
+  <link rel="apple-touch-icon" href="/images/favicon/apple-touch-icon.png">
+
+  <link rel="manifest" href="/images/favicon/site.webmanifest">
+
+  <meta name="theme-color" content="#121212">
+
+</head>
+
+
+
+<body class="antialiased">
+
+
+
+  <!-- HEADER -->
+
+  <header class="sticky top-0 z-50 bg-gray-950-custom/80 backdrop-blur-lg shadow-md">
+
+    <nav class="container mx-auto max-w-6xl px-4 py-4">
+
+      <div class="flex items-center justify-between">
+
+        <!-- Logo -->
+
+        <a href="index.html#home" class="text-2xl font-bold text-white transition-colors hover:text-amber-500">
+
+          India Express
+
+        </a>
+
+
+
+        <!-- Desktop Nav -->
+
+        <div class="hidden space-x-6 md:flex">
+
+          <a href="index.html" class="text-gray-300 transition-colors hover:text-amber-500">Go back</a>
+
+          <a href="order.html" class="text-amber-500 border-b border-amber-500 pb-1">Order Online</a>
+
+        </div>
+
+
+
+        <!-- Social Icons -->
+
+        <div class="hidden md:flex items-center space-x-4">
+
+          <a href="https://www.instagram.com/indiaexpresstulum" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-pink-500 transition">
+
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+
+              <path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2zm0 1.5A4.25 4.25 0 0 0 3.5 7.75v8.5A4.25 4.25 0 0 0 7.75 20.5h8.5a4.25 4.25 0 0 0 4.25-4.25v-8.5A4.25 4.25 0 0 0 16.25 3.5h-8.5zm4.25 3.25a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 1.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7zm5.5-.75a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/>
+
+            </svg>
+
+          </a>
+
+
+
+          <a href="https://www.facebook.com/indiaexpresstulum" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-blue-500 transition">
+
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+
+              <path d="M22 12a10 10 0 1 0-11.5 9.9v-7h-2v-3h2v-2.3c0-2 1.2-3.2 3-3.2.9 0 1.8.16 1.8.16v2h-1c-1 0-1.3.63-1.3 1.3V12h2.2l-.35 3h-1.85v7A10 10 0 0 0 22 12"/>
+
+            </svg>
+
+          </a>
+
+        </div>
+
+
+
+        <!-- Mobile Button -->
+
+        <div class="md:hidden">
+
+          <a href="index.html" class="px-4 py-2 text-sm font-medium text-white bg-amber-600 rounded-lg shadow-md transition-transform hover:scale-105">
+
+            Go Back
+
+          </a>
+
+        </div>
+
+      </div>
+
+    </nav>
+
+  </header>
+
+
+
+  <main>
+
+    <!-- Hero / Order Section -->
+
+    <section id="order" class="min-h-screen flex flex-col justify-center items-center text-center relative p-6" style="background-image: url('images/cover.png'); background-size: cover; background-position: center;">
+
+      <!-- <div class="absolute inset-0 bg-black/60"></div> -->
+
+
+
+      <div class="relative z-10 max-w-xl mx-auto">
+
+        <h1 class="text-4xl font-bold text-[#F8E2B1] sm:text-4xl md:text-6xl mb-6">Place Order for Pickup</h1>
+
+        <!-- <p class="text-lg text-gray-300 mb-10">Place order for pickup.</p> -->
+
+
+
+        <!-- GloriaFood Widget -->
+
+        <div class="glf-button-wrapper">
+
+          <span class="glf-button"
+
+                data-glf-cuid="90f79766-cc7f-41c5-b837-88ab81f0d512"
+
+                data-glf-ruid="31727cac-1e5e-423c-ae92-aeadcb89351e">
+
+            See MENU & Order
+
+          </span>
+
+
+          <!-- Remiving Table Reservation Button for now-->
+           <!--
+          <span class="glf-button reservation"
+
+                data-glf-cuid="90f79766-cc7f-41c5-b837-88ab81f0d512"
+
+                data-glf-ruid="31727cac-1e5e-423c-ae92-aeadcb89351e"
+
+                data-glf-reservation="true">
+
+            Table Reservation
+
+          </span>
+
+          -->
+        </div>
+
+        <script src="https://www.fbgcdn.com/embedder/js/ewm2.js" defer async></script>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+
+  <!-- FOOTER -->
+
+  <footer class="py-10 bg-gray-950-custom">
+
+    <div class="container mx-auto max-w-6xl px-4 text-center text-gray-400">
+
+      <p>&copy; 2025 India Express Tulum. All rights reserved. Since 2020</p>
+
+    </div>
+
+
+
+    <!-- Mobile Social Icons -->
+
+    <div class="flex md:hidden justify-center space-x-6 mt-6">
+
+      <a href="https://www.instagram.com/indiaexpress.tulum" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-pink-500 transition">
+
+        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+
+          <path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2zm0 1.5A4.25 4.25 0 0 0 3.5 7.75v8.5A4.25 4.25 0 0 0 7.75 20.5h8.5a4.25 4.25 0 0 0 4.25-4.25v-8.5A4.25 4.25 0 0 0 16.25 3.5h-8.5zm4.25 3.25a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 1.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7zm5.5-.75a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/>
+
+        </svg>
+
+      </a>
+
+
+
+      <a href="https://www.facebook.com/indiaexpresstulum/" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-blue-500 transition">
+
+        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+
+          <path d="M22 12a10 10 0 1 0-11.5 9.9v-7h-2v-3h2v-2.3c0-2 1.2-3.2 3-3.2.9 0 1.8.16 1.8.16v2h-1c-1 0-1.3.63-1.3 1.3V12h2.2l-.35 3h-1.85v7A10 10 0 0 0 22 12"/>
+
+        </svg>
+
+      </a>
+
+    </div>
+
+  </footer>
+
+
+
+  <!-- Button alignment fix -->
+
+  <style>
+
+    .glf-button-wrapper {
+
+      display: flex;
+
+      justify-content: center;
+
+      align-items: center;
+
+      gap: 12px;
+
+      flex-wrap: wrap;
+
+    }
+
+
+
+    .glf-button {
+
+      display: inline-block !important;
+
+      background-color: #e3422a !important;
+
+      color: #fff !important;
+
+      padding: 14px 28px !important;
+
+      border-radius: 8px !important;
+
+      font-weight: 600 !important;
+
+      cursor: pointer !important;
+
+      text-transform: uppercase !important;
+
+      line-height: 1.2 !important;
+
+      font-size: 16px !important;
+
+      transition: transform 0.2s ease-in-out;
+
+      min-height: 52px !important;
+
+    }
+
+
+
+    .glf-button:hover {
+
+      transform: scale(1.05);
+
+      background-color: #f55a3d !important;
+
+    }
+
+
+
+    @media (max-width: 640px) {
+
+      .glf-button-wrapper {
+
+        flex-direction: column;
+
+      }
+
+    }
+
+  </style>
+
+</body>
+
+</html>
+
